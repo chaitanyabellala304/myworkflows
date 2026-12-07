@@ -1,0 +1,16 @@
+{
+	"name": "chaitanyaadf2",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus2",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "14aae83f-980d-4cca-b515-1e6830ab1f3f",
+		"tenantId": "629cb09f-6ecd-43ce-bf0b-3c2412345141"
+	}
+}

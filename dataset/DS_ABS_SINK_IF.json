@@ -1,0 +1,31 @@
+{
+	"name": "DS_ABS_SINK_IF",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_ABS_eastus",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"sinkcontainer": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"container": {
+					"value": "@dataset().sinkcontainer",
+					"type": "Expression"
+				}
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

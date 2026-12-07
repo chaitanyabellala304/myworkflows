@@ -1,0 +1,93 @@
+{
+	"name": "DS_ABS_SOURCE_JSON_AND_CSV",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_ABS",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Json",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"container": "input"
+			}
+		},
+		"schema": {
+			"type": "object",
+			"properties": {
+				"airports": {
+					"type": "array",
+					"items": {
+						"type": "object",
+						"properties": {
+							"code": {
+								"type": "string"
+							},
+							"name": {
+								"type": "string"
+							},
+							"city": {
+								"type": "string"
+							},
+							"country": {
+								"type": "string"
+							},
+							"lat": {
+								"type": "number"
+							},
+							"lon": {
+								"type": "number"
+							}
+						}
+					}
+				},
+				"name": {
+					"type": "string"
+				},
+				"code": {
+					"type": "string"
+				},
+				"capital": {
+					"type": "string"
+				},
+				"region": {
+					"type": "string"
+				},
+				"population": {
+					"type": "integer"
+				},
+				"currency": {
+					"type": "string"
+				},
+				"countries": {
+					"type": "array",
+					"items": {
+						"type": "object",
+						"properties": {
+							"name": {
+								"type": "string"
+							},
+							"code": {
+								"type": "string"
+							},
+							"capital": {
+								"type": "string"
+							},
+							"region": {
+								"type": "string"
+							},
+							"population": {
+								"type": "integer"
+							},
+							"currency": {
+								"type": "string"
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
